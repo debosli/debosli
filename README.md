@@ -21,6 +21,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**AI Invoice Extractor**](https://github.com/debosli/ai-invoice-extractor) | Reads PDF and photo invoices, pulls vendor, dates, line items and totals, checks the math, duplicates and approved prices, then exports to Excel and Google Sheets. | Claude API, Python, FastAPI, n8n |
+| [**WhatsApp Booking Assistant**](https://github.com/debosli/whatsapp-booking-assistant) | An AI assistant for a service business that answers customers on WhatsApp, checks real team schedules, and books, moves or cancels visits. | Claude API, WhatsApp Cloud API, SQLite, n8n |
 | [**FairCool**](https://github.com/debosli/faircool) | A camera reads what people in a room are wearing, an ML model estimates who feels cold or hot, and the AC picks the fairest temperature. Runs fully in the browser. | YOLO11n pose + cls, LightGBM, ONNX Runtime Web |
 | [**Handwritten Digit Classifier**](https://github.com/debosli/handwritten-digit-classifier-CNN-) | Draw a digit on a canvas and a CNN predicts it live, 99% validation accuracy. [Live demo](https://huggingface.co/spaces/simanisjawa/handwritten-digit-classifier) | TensorFlow, Keras, Streamlit |
 | [**Crypto News Sentiment**](https://github.com/debosli/sentiment-analysis-crypto-news) | NLP pipeline that classifies crypto news sentiment and compares three models (80% accuracy with Logistic Regression). | NLTK, scikit-learn, TF-IDF |
